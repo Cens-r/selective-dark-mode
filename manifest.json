@@ -1,0 +1,19 @@
+{
+  "name": "Selective Dark Mode",
+  "description": "A plugin to enable selective dark mode for specific websites.",
+  "version": "0.1.0",
+  "manifest_version": 3,
+
+  "action": {
+    "default_icon": "images/icon.png",
+    "default_popup": "popup/popup.html"
+  },
+
+  "permissions": [ "scripting", "activeTab", "contextMenus", "storage", "webNavigation" ],
+  "host_permissions": [ "http://*/*", "https://*/*" ],
+
+  "background": {
+    "service_worker": "scripts/service-worker.js",
+    "type": "module"
+  }
+}
